@@ -8,13 +8,13 @@ function Header(props) {
         <img src={props.src} alt="backgroundimage" className="bgImage" />
         <div className="overlay">
           <div>
-            <div class="text">
+            <div className="text">
               <h2>Local. Natural. Sustainable</h2>
 
-              <form class="example" action="action_page.php">
+              <form className="example" action="action_page.php">
                 <input type="text" placeholder="Search..." name="search" />
                 <button type="submit">
-                  <i class="fa fa-search"></i>
+                  <i className="fa fa-search"></i>
                 </button>
               </form>
             </div>

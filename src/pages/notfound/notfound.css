@@ -1,0 +1,19 @@
+.notfound {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem;
+  text-align: center;
+}
+
+.notfound-code {
+  margin: 0;
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.notfound-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  font-weight: 600;
+}

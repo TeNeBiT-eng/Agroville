@@ -25,7 +25,7 @@ const Home = () => {
           <div className="about-overlay">
             <div className="about-heading">
               <h2>About Us</h2>
-              <div class="text_illustration">
+              <div className="text_illustration">
                 <div className="about-text">
                   <p>
                     We are a professional multi-species livestock marketing and
@@ -57,7 +57,7 @@ const Home = () => {
                   <div className="ilustration-container">
                     <div className="ilustration-text">
                       <div className="illustration-img">
-                        <img src={Livestock} alt="" />
+                        <img src={Livestock} alt="Livestock illustration" />
                       </div>
                       <h6>Livestock Sales</h6>
                       <p>
@@ -70,9 +70,9 @@ const Home = () => {
                   <div className="ilustration-container">
                     <div className="ilustration-text">
                       <div className="illustration-img">
-                        <img src={Veterinary} alt="" />
+                        <img src={Veterinary} alt="Veterinary care illustration" />
                       </div>
-                      <h6>Livestock Sales</h6>
+                      <h6>Veterinary Services</h6>
                       <p>
                         We are a professional multi-species livestock marketing
                         and frozen food company owned by farmers.
@@ -83,9 +83,9 @@ const Home = () => {
                   <div className="ilustration-container">
                     <div className="ilustration-text">
                       <div className="illustration-img">
-                        <img src={Frozenfood} alt="" />
+                        <img src={Frozenfood} alt="Frozen food illustration" />
                       </div>
-                      <h6>Livestock Sales</h6>
+                      <h6>Frozen Foods</h6>
                       <p>
                         We are a professional multi-species livestock marketing
                         and frozen food company owned by farmers.
@@ -96,9 +96,9 @@ const Home = () => {
                   <div className="ilustration-container">
                     <div className="ilustration-text">
                       <div className="illustration-img">
-                        <img src={Investment} alt="" />
+                        <img src={Investment} alt="Livestock investment illustration" />
                       </div>
-                      <h6>Livestock Sales</h6>
+                      <h6>Livestock Investment</h6>
                       <p>
                         We are a professional multi-species livestock marketing
                         and frozen food company owned by farmers.

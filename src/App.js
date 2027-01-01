@@ -6,6 +6,7 @@ import Contactus from "./pages/contactus/Contactus";
 import Signup from "./pages/signup/Signup";
 import Cart from "./pages/cart/Cart";
 import Login from "./pages/login/Login";
+import NotFound from "./pages/notfound/NotFound";
 import { Routes, Route } from "react-router-dom";
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
         <Route path="signup" element={<Signup />} />
         <Route path="cart" element={<Cart />} />
         <Route path="login" element={<Login />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </>
   );

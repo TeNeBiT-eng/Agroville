@@ -8,7 +8,7 @@ function Header(props) {
         <img src={props.src} alt="backgroundimage" className="bgImage" />
         <div className="overlay">
           <div>
-            <div class="text">
+            <div className="text">
               <h2>{props.heading}</h2>
               <h4>{props.text}</h4>
             </div>
